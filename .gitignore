@@ -1,0 +1,62 @@
+# Gradle
+.gradle/
+build/
+out/
+.gradle-app.setting
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+*.log
+!gradle-wrapper.jar
+
+# ForgeGradle specific
+run/
+eclipse/
+idea/
+mcp/
+reobf/
+src/main/resources/META-INF/
+src/main/resources/pack.mcmeta
+src/main/resources/assets/*/lang/*.json
+src/main/resources/data/*/advancements/*.json
+src/main/resources/data/*/loot_tables/*.json
+src/main/resources/data/*/recipes/*.json
+src/main/resources/data/*/tags/*.json
+src/main/resources/data/*/worldgen/*.json
+src/main/resources/assets/*/models/*.json
+src/main/resources/assets/*/blockstates/*.json
+src/main/resources/assets/*/textures/block/*.png.mcmeta
+src/main/resources/assets/*/textures/item/*.png.mcmeta
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+tmp/
+*.launch
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.swp
+*~
+*.bak
+*.orig
+*.rej
